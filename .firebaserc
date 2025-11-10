@@ -1,0 +1,8 @@
+{
+  "projects": {
+    "default": "distibuida-firebase",
+    "hello": "distibuida-firebase"
+  },
+  "targets": {},
+  "etags": {}
+}
